@@ -1,0 +1,358 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0b0911;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+
+header {
+    background: #15111e;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #30253f;
+}
+
+header span, .welcome span {
+    color: #a678ff;
+}
+
+header p {
+    color: #a9e8b2;
+}
+
+/* MAIN */
+
+main {
+    width: 85%;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* DIGITAL CLOCK */
+
+.clock-card {
+    text-align: center;
+    background: linear-gradient(120deg, #291a43, #171220);
+    border: 1px solid #49375f;
+    border-radius: 15px;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+.clock-card p {
+    color: #aaa2b8;
+}
+
+.clock-card h1 {
+    color: #c6a6ff;
+    font-size: 55px;
+    margin: 12px;
+}
+
+.clock-card h3 {
+    color: #a9e8b2;
+}
+
+/* WELCOME */
+
+.welcome {
+    text-align: center;
+    padding: 35px 10px;
+    color: #aaa2b8;
+}
+
+.welcome h1 {
+    color: white;
+    margin: 15px 0;
+    font-size: 35px;
+}
+
+/* COMMON */
+
+h2 {
+    margin-bottom: 15px;
+}
+
+.card {
+    background: #171220;
+    border: 1px solid #30253f;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 30px;
+}
+
+/* BUTTONS */
+
+button {
+    background: #8b5cf6;
+    color: white;
+    border: none;
+    padding: 11px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+button:hover {
+    background: #7541df;
+}
+
+/* MOTIVATION */
+
+.quote {
+    text-align: center;
+    margin-top: 20px;
+    background: linear-gradient(120deg, #291a43, #171220);
+}
+
+.quote p {
+    color: #a678ff;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.quote h2 {
+    font-weight: normal;
+    line-height: 1.5;
+}
+
+/* TIMER */
+
+.timer-card {
+    text-align: center;
+    background: #1b1528;
+}
+
+.timer-card h1 {
+    color: #c6a6ff;
+    font-size: 70px;
+    margin: 20px;
+}
+
+.timer-card p {
+    color: #aaa2b8;
+    margin: 15px;
+}
+
+.timer-card .active {
+    background: #5d35a8;
+    border: 1px solid #c6a6ff;
+}
+
+/* DAILY GOALS */
+
+.goal-input {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input[type="text"] {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    background: #211b2c;
+    border: 1px solid #49375f;
+    border-radius: 7px;
+    color: white;
+}
+
+#progressText {
+    color: #c6a6ff;
+    margin: 12px 0;
+}
+
+.progress {
+    background: #30253f;
+    height: 8px;
+    border-radius: 10px;
+    margin: 15px 0 20px;
+    overflow: hidden;
+}
+
+#progressBar {
+    background: #a678ff;
+    width: 0%;
+    height: 8px;
+    border-radius: 10px;
+}
+
+.task {
+    background: #211b2c;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 7px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.task span {
+    flex: 1;
+}
+
+.task.completed span {
+    text-decoration: line-through;
+    color: #82788f;
+}
+
+.task button {
+    background: #b33b57;
+    padding: 7px 12px;
+}
+
+/* WATER REMINDER */
+
+.water-card {
+    text-align: center;
+    background: linear-gradient(135deg, #171d35, #171220);
+}
+
+.water-card h3 {
+    color: #a6c8ff;
+    margin-bottom: 12px;
+}
+
+.water-card h1 {
+    color: #8bbcff;
+    font-size: 40px;
+    margin: 20px;
+}
+
+#waterBar {
+    height: 8px;
+    width: 0%;
+    background: linear-gradient(90deg, #438cff, #a678ff);
+    border-radius: 10px;
+}
+
+#waterMessage {
+    color: #aaa2b8;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+/* STATISTICS */
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    text-align: center;
+}
+
+.stats .card h1 {
+    color: #c6a6ff;
+    margin-bottom: 10px;
+}
+
+.stats .card p {
+    color: #aaa2b8;
+}
+
+/* WEEKLY REPORT */
+
+.report-subtitle {
+    color: #aaa2b8;
+    margin-bottom: 20px;
+}
+
+.weekly-report {
+    display: flex;
+    align-items: end;
+    justify-content: space-around;
+    gap: 12px;
+    height: 190px;
+    border-bottom: 1px solid #49375f;
+    padding: 10px 0;
+}
+
+.report-day {
+    flex: 1;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+}
+
+.report-bar {
+    width: 65%;
+    max-width: 45px;
+    min-height: 3px;
+    background: linear-gradient(180deg, #c6a6ff, #7541df);
+    border-radius: 7px 7px 0 0;
+}
+
+.report-day p {
+    color: #aaa2b8;
+    font-size: 12px;
+}
+
+.report-day span {
+    color: #c6a6ff;
+    font-size: 11px;
+}
+
+#weeklyTotal {
+    color: #c6a6ff;
+    margin-top: 20px;
+    text-align: center;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #aaa2b8;
+    border-top: 1px solid #30253f;
+}
+
+footer b {
+    color: #c6a6ff;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+    main {
+        width: 92%;
+    }
+
+    .welcome h1 {
+        font-size: 27px;
+    }
+
+    .clock-card h1 {
+        font-size: 40px;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    .goal-input {
+        flex-direction: column;
+    }
+
+    .timer-card h1 {
+        font-size: 55px;
+    }
+
+    .weekly-report {
+        gap: 5px;
+    }
+}

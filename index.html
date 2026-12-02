@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FocusZone - Smart Study Room</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>Focus<span>Zone.</span></h2>
+        <p>● Ready to focus</p>
+    </header>
+
+    <main>
+
+        <!-- LIVE DIGITAL CLOCK -->
+        <div class="clock-card">
+            <p id="date"></p>
+            <h1 id="clock">00:00:00</h1>
+            <h3 id="greeting">Welcome!</h3>
+        </div>
+
+        <!-- DAILY MOTIVATION -->
+        <div class="card quote">
+            <p>✦ DAILY MOTIVATION</p>
+            <h2 id="quote">Small progress is still progress.</h2>
+            <button onclick="newQuote()">New Quote</button>
+        </div>
+
+        <!-- WELCOME -->
+        <div class="welcome">
+            <h1>Welcome to <span>FocusZone</span></h1>
+            <p>Stay focused. Stay consistent. Achieve more.</p>
+        </div>
+
+        <!-- FOCUS TIMER -->
+        <h2>Focus Timer</h2>
+
+        <div class="card timer-card">
+
+            <button onclick="setMode('focus')" id="focusTab" class="active">Focus</button>
+            <button onclick="setMode('break')" id="breakTab">Break</button>
+
+            <h1 id="timer">25:00</h1>
+            <p id="timerLabel">Time to concentrate!</p>
+
+            <button onclick="startTimer()" id="startBtn">Start</button>
+            <button onclick="resetTimer()">Reset</button>
+
+            <p>Completed Sessions: <span id="sessions">0</span></p>
+
+        </div>
+
+        <!-- DAILY GOALS -->
+        <h2>Daily Goals</h2>
+
+        <div class="card">
+
+            <div class="goal-input">
+                <input type="text" id="taskInput" placeholder="Enter your study goal">
+                <button onclick="addTask()">+ Add</button>
+            </div>
+
+            <p id="progressText">0 of 0 completed</p>
+
+            <div class="progress">
+                <div id="progressBar"></div>
+            </div>
+
+            <div id="taskList"></div>
+
+        </div>
+
+        <!-- WATER REMINDER -->
+        <h2>Water Reminder 💧</h2>
+
+        <div class="card water-card">
+
+            <h3>Stay Hydrated!</h3>
+            <p>Daily Goal: 8 Glasses</p>
+
+            <h1 id="waterCount">0 / 8</h1>
+
+            <div class="progress">
+                <div id="waterBar"></div>
+            </div>
+
+            <button onclick="addWater()">+ Drink Water</button>
+            <button onclick="removeWater()">- Undo</button>
+
+            <p id="waterMessage">Drink water and stay healthy!</p>
+
+        </div>
+
+        <!-- YOUR PROGRESS -->
+        <h2>Your Progress</h2>
+
+        <div class="stats">
+
+            <div class="card">
+                <h1 id="studyTime">0</h1>
+                <p>Study Minutes Today</p>
+            </div>
+
+            <div class="card">
+                <h1 id="completedTasks">0</h1>
+                <p>Goals Completed</p>
+            </div>
+
+            <div class="card">
+                <h1 id="sessionCount">0</h1>
+                <p>Focus Sessions</p>
+            </div>
+
+        </div>
+
+        <!-- WEEKLY STUDY REPORT -->
+        <h2>Weekly Study Report</h2>
+
+        <div class="card">
+
+            <p class="report-subtitle">Your study time during the last 7 days</p>
+
+            <div id="weeklyReport" class="weekly-report"></div>
+
+            <h3 id="weeklyTotal">Total: 0 minutes</h3>
+
+        </div>
+
+    </main>
+
+    <footer>
+        Made with 💜 by <b>Navya Gupta</b> | FocusZone © 2026
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
